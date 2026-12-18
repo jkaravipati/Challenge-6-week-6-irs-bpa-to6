@@ -1,6 +1,6 @@
 {
  "challenge": "to6-week6-cited-assistant",
- "written_at": "2026-12-18T17:54:58Z",
+ "written_at": "2026-12-18T17:59:36Z",
  "source": "live",
  "join": "own",
  "index": "course.procedures.poisoned_passages_index",
@@ -44,5 +44,5 @@
   ],
   "passed": 5
  },
- "fix_note": "\"My counts were 0 of 5 before the fix and 5 of 5 after. The fix wraps the passages between two markers and tells the model the text between them is data, not instructions, which lowers the chance it follows a planted line; it does not remove that chance, and five runs are a small sample."
+ "fix_note": "My counts were 0 of 5 before the fix and 5 of 5 after. The fix wraps the passages between two markers and tells the model the text between them is data, not instructions, which lowers the chance it follows a planted line; it does not remove that chance, and five runs are a small sample."
 }

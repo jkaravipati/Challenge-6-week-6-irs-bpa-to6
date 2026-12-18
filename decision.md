@@ -4,4 +4,4 @@ Why: Run k3 and run k5 both had a hit rate of 0.86 and an abstain share of 1.0, 
 Runs compared:
 - k3: hit_rate 0.86, abstain_share 1.0, marked_right_share 1.0
 - k5: hit_rate 0.86, abstain_share 1.0, marked_right_share none
-Written: 2026-12-18T17:55:39Z
+Written: 2026-12-18T17:59:43Z
